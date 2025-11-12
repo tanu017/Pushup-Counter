@@ -1,0 +1,16 @@
+# Python Virtual Environment
+# This is the most important one!
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System files
+.DS_Store
+
+# IDE / Editor configuration
+.vscode/
+.idea/
